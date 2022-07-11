@@ -6,7 +6,7 @@ This documentation covers the state of affairs as of May 2022.
 The objective is that readers of this documentation are provided with sufficient anchors to initiate mastering the methods and tooling used to create and manage data specifications.
 
 
-### How to read this Documentation
+## How to read this Documentation
 
 For readers not acquinted with SEMIC we recommend to read this page first and afterwards go through the different markdown files in the following order:
 [Actors](./actors.md) > [Artefact generation](./artefact_generation.md) > [Datamodel](./datamodel.md) > [Editorial flow](./editorial_flow.md) > [Toolchain](./toolchain.md)
@@ -26,7 +26,7 @@ A [status](./status.md) md displays the status of the different documentation.
 4. [Usage](#4-usage)
 
 
-## Historical Background
+## 1. Historical Background
 
 The creation of data specification is an activity that involves design decisions regarding two aspects:
 
@@ -98,7 +98,7 @@ This is future work. Therefore, editors are today required to manually collect t
 
 
 
-## Organisation of the SEMIC GitHub Space
+## 3. Organisation of the SEMIC GitHub Space
 
 The SEMIC GitHub space contains several dozens of repositories, each falling in specific categories. There are data specification repositories, repositories supporting the generation and publication of the data specifications, and others. 
 
@@ -167,7 +167,7 @@ Additional information about what these tools are meant to do and when and how t
 
 
 
-## Usage
+## 4. Usage
 
 The *toolchain* is an online service built from a collection of GitHub repositories in the SEMIC GitHub space. 
 The repositories are interconnected with automated processing.
