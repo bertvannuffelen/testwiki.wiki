@@ -1,4 +1,4 @@
-**[<<< Previous page: Datamodel](Modeling-Data-Specifications) --- [Next page: Toolchain >>>](Toolchain-for-publishing-data-specifications)**
+**[<<< Previous page: Data model](Modeling-Data-Specifications) --- [Next page: Toolchain >>>](Toolchain-for-publishing-data-specifications)**
 
 
 An editorial flow is initiated when issues for a data specification are to be addressed.
@@ -215,5 +215,5 @@ Since the `baptismal name` is a new property, and thus got a new PURI assigned, 
 
 [9] [doc directory](https://github.com/SEMICeu/uri.semic.eu-generated/tree/example/doc)
 
-**[<<< Previous page: Datamodel](Modeling-Data-Specifications) --- [Next page: Toolchain >>>](Toolchain-for-publishing-data-specifications)**
+**[<<< Previous page: Data model](Modeling-Data-Specifications) --- [Next page: Toolchain >>>](Toolchain-for-publishing-data-specifications)**
 
