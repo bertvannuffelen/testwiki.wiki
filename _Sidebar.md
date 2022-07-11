@@ -1,4 +1,4 @@
-1. [Documentation-(Home)](Home)
+1. [Documentation (Home)](Home)
 2. [Artefact Generation](Artefact-Generation-Process)
 3. [Modeling Data Specifications](Modeling-Data-Specifications)
 4. [Editorial Flow](Editorial-flow)
