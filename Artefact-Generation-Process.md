@@ -1,4 +1,4 @@
-**[<<< Previous page: Actors](./actors.md) --- [Next page: Datamodel >>>](./datamodel.md)**
+**[<<< Previous page: Actors](Actors) --- [Next page: Datamodel >>>](Modeling-Data-Specifications)**
 
 This chapter describes the artefact generation process for a data specification.
 The target audience for this chapter are experienced editors and developers who want to understand and improve the artefact generation.
@@ -155,6 +155,6 @@ The integration is best applied on a working setup.
 When the new artefact generator has reached maturity, this additional generation possibility should be shared with the community, by adding it as part of a new version of the
 [OSLO-publicationenvironment-template](https://github.com/Informatievlaanderen/OSLO-publicationenvironment-template).
 
-**[<<< Previous page: Actors](./actors.md) --- [Next page: Datamodel >>>](./datamodel.md)**
+**[<<< Previous page: Actors](Actors) --- [Next page: Datamodel >>>](Modeling-Data-Specifications)**
 
 
