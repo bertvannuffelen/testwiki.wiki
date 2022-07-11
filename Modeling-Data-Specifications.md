@@ -171,7 +171,7 @@ The description of the impact and usage of each of the possible annotations is b
 Without going into the details, the figure below shows the abstract metamodel of the information that the UML Conversion Tool extracts from the UML model augmented with annotations. 
 For instance, the metamodel shows that there are _properties_ extracted, and that they may have a label associated. 
 
-![EA-annotation.jpg](./images/EA-annotation.jpg)
+![EA-annotation.jpg](https://github.com/SEMICeu/documentation/blob/main/images/EA-annotation.jpg)
 
 Most attributes in the above figure correspond to an annotation. 
 They are implemented as **tags**. 
@@ -215,7 +215,7 @@ Application profile editors are thus supported when reusing existing vocabularie
 
 The following screenshot shows the class _Person_ defined in the Core Person Vocabulary, when edited in Enterprise Architect. 
 
-![EA-example.png](./images/EA-example.png)
+![EA-example.png](https://github.com/SEMICeu/documentation/blob/main/images/EA-example.png)
 
 In the middle of the screenshot we can see the graphical representation of the (partial) UML diagram where the class _Person_ is selected. 
 On the right hand side the tags for the selected _Person_ class are shown.
