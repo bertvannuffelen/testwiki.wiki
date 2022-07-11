@@ -1,4 +1,4 @@
-# Documentation (Home)
+# Documentation
 
 This repository contains the overview documentation describing the resources and tools developed and used by the Semantic Interoperability Community ([SEMIC](https://joinup.ec.europa.eu/collection/semantic-interoperability-community-semic)).
 
