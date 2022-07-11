@@ -15,7 +15,7 @@ Relevant links to items described in the following sections are numbered through
 # 1. Generic editorial flow
 
 
-![Generic editorial flow](./images/editorial-flow-generic.jpg)
+![Generic editorial flow](https://github.com/SEMICeu/documentation/blob/main/images/editorial-flow-generic.jpg)
 
 
 The editorial flow consist of 3 larger parts, with 6 steps in total:
