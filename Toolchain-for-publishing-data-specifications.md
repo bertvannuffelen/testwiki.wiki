@@ -53,7 +53,7 @@ The result produced by the OSLO toolchain can be seen at the portal of the **Fle
 
 The high level design of the OSLO toolchain is illustrated in the figure below.
 
-![./images/toolchain-generic.jpg](./images/toolchain-generic.jpg)
+![Toolchain generic](https://github.com/SEMICeu/documentation/blob/main/images/toolchain-generic.jpg)
 
 The objective is to automate the publication of the data specifications on a publication environment.
 A _publication environment_ is a website identified by a domain. 
