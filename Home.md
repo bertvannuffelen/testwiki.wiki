@@ -1,1 +1,5 @@
-Welcome to the testwiki wiki!
+* [Home](Documentation-(Home))
+* [Artefact Generation](Artefact-Generation-Process)
+* [Modeling Data Specifications](Modeling-Data-Specifications)
+* [Editorial Flow](Editorial-flow)
+* [Toolchain for publishing data specifications](Toolchain-for-publishing-data-specifications)
